@@ -66,7 +66,14 @@
 				? 'SERV0 with the steel panels removed, revealing its turquoise frame and internal assembly.'
 				: 'SERV0, my turquoise and steel CoreXY printer, with its panels on.'}
 		>
-			<img src="/projects/serv0-open.webp" width="2547" height="3296" alt="" fetchpriority="high" />
+			<img
+				class="interior"
+				src="/projects/serv0-open.webp"
+				width="2547"
+				height="3296"
+				alt=""
+				fetchpriority="high"
+			/>
 			<img
 				class="panels"
 				src="/projects/serv0.webp"
@@ -504,6 +511,20 @@
 		display: block;
 		width: 100%;
 		height: auto;
+	}
+	.machine .interior {
+		opacity: 0;
+		visibility: hidden;
+		transition:
+			opacity 400ms ease-out,
+			visibility 0s linear 400ms;
+	}
+	.hero.panels-open .interior {
+		opacity: 1;
+		visibility: visible;
+		transition:
+			opacity 500ms ease-out 100ms,
+			visibility 0s;
 	}
 	.machine .panels {
 		position: absolute;
