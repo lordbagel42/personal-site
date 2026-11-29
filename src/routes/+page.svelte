@@ -66,7 +66,14 @@
 				? 'SERV0 with the steel panels removed, revealing its turquoise frame and internal assembly.'
 				: 'SERV0, my turquoise and steel CoreXY printer, with its panels on.'}
 		>
-			<img src="/projects/serv0-open.webp" width="2547" height="3296" alt="" fetchpriority="high" />
+			<img
+				class="base"
+				src="/projects/serv0-open.webp"
+				width="2547"
+				height="3296"
+				alt=""
+				fetchpriority="high"
+			/>
 			<img
 				class="panels"
 				src="/projects/serv0.webp"
@@ -451,6 +458,7 @@
 		--drift: 0px;
 		--counter: 0px;
 		--tilt: -7deg;
+		--wipe: 900ms;
 	}
 	.hero-intro {
 		position: absolute;
@@ -505,10 +513,20 @@
 		width: 100%;
 		height: auto;
 	}
+	/* Keep the open render out of the paint until the reveal. The delay holds
+	   it visible during the wipe back to the panels. */
+	.machine .base {
+		opacity: 0;
+		transition: opacity 0s linear var(--wipe);
+	}
+	.hero.panels-open .base {
+		opacity: 1;
+		transition-delay: 0s;
+	}
 	.machine .panels {
 		position: absolute;
 		inset: 0;
-		transition: clip-path 900ms cubic-bezier(0.16, 1, 0.3, 1);
+		transition: clip-path var(--wipe) cubic-bezier(0.16, 1, 0.3, 1);
 		clip-path: inset(0 0 0 0);
 	}
 	.hero.panels-open .panels {
@@ -1683,6 +1701,9 @@
 		}
 	}
 	@media (prefers-reduced-motion: reduce) {
+		.hero {
+			--wipe: 0ms;
+		}
 		.first-name,
 		.surname,
 		.machine {
