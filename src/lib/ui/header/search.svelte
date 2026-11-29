@@ -9,13 +9,13 @@
 		{
 			label: 'About',
 			detail: 'Engineering & Hack Club',
-			hash: 'about',
+			hash: 'letter',
 			keywords: ['engineer', 'raygen', 'hack club']
 		},
 		{
 			label: 'Things I’ve made',
 			detail: 'SERV0, DAVID & Stardance',
-			hash: 'work',
+			hash: 'projects',
 			keywords: ['work', 'projects', 'portfolio', 'serv0', 'david', 'stardance']
 		},
 		{
