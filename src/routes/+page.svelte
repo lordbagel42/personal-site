@@ -505,6 +505,13 @@
 		width: 100%;
 		height: auto;
 	}
+	.machine > img:not(.panels) {
+		transition: clip-path 900ms cubic-bezier(0.16, 1, 0.3, 1);
+		clip-path: inset(100% 0 0 0);
+	}
+	.hero.panels-open .machine > img:not(.panels) {
+		clip-path: inset(0 0 0 0);
+	}
 	.machine .panels {
 		position: absolute;
 		inset: 0;
