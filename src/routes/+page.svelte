@@ -335,6 +335,22 @@
 				<a href="https://github.com/lordbagel42">Find my code on GitHub</a>
 			</div>
 		</div>
+		<div class="software-body software-project" id="project-interns">
+			<div class="software-identity">
+				<h3><a href="https://interns.raygen.dev">Disposable Interns</a></h3>
+				<p>Side project · Open source<br />November 2026</p>
+			</div>
+			<div class="software-copy">
+				<p>
+					Say “hey intern” in Slack and a fresh AI intern gets its own Linux computer, does the one
+					job, reports back in the thread, and gets fired. Every change it makes reaches you as a
+					pull request, and its last words go on the Wall of Former Interns.
+				</p>
+				<a href="https://interns.raygen.dev">Meet the interns</a><a
+					href="https://github.com/lordbagel42/interns">Run your own</a
+				>
+			</div>
+		</div>
 		<div class="software-footer">
 			<p>Same curiosity. Different materials.</p>
 			<p>
@@ -696,6 +712,24 @@
 		display: inline-block;
 		font-size: 13px;
 		margin-top: 6px;
+	}
+	.software-project {
+		margin-top: 55px;
+		padding-top: 40px;
+		border-top: 1px solid var(--line);
+	}
+	.software-project h3 {
+		font-size: 43px;
+		font-weight: 550;
+		line-height: 1.05;
+		letter-spacing: -0.035em;
+		margin-bottom: 14px;
+	}
+	.software-project h3 a {
+		text-decoration: none;
+	}
+	.software-project .software-copy a + a {
+		margin-left: 22px;
 	}
 	.software-footer {
 		display: grid;

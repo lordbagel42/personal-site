@@ -14,9 +14,9 @@
 		},
 		{
 			label: 'Things I’ve made',
-			detail: 'SERV0, DAVID & Stardance',
+			detail: 'SERV0, DAVID, Stardance & interns',
 			hash: 'projects',
-			keywords: ['work', 'projects', 'portfolio', 'serv0', 'david', 'stardance']
+			keywords: ['work', 'projects', 'portfolio', 'serv0', 'david', 'stardance', 'interns']
 		},
 		{
 			label: 'Say hello',
