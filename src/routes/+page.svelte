@@ -45,6 +45,10 @@
 	description="Raygen Rupe makes machines, writes software, and helps other people make things, too. Explore open-source 3D printers, hardware, and a life of making."
 />
 
+<svelte:head>
+	<meta name="sitewarden-verification" content="sw-60a4d292cdf7ddee26529e666be7e25e" />
+</svelte:head>
+
 <main id="main" tabindex="-1">
 	<section
 		class="hero"
