@@ -1,5 +1,6 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
+	import { resolve } from '$app/paths';
 	import Meta from '$lib/components/site/Meta.svelte';
 
 	let panelsOpen = $state(false);
@@ -443,7 +444,7 @@
 			<div class="club-links">
 				<a href="https://link.raygen.dev">Around the internet</a><a
 					href="mailto:raygenrrupe@gmail.com">Say hello</a
-				><a href="https://rxresu.me/raygenrrupe/resume">My résumé</a>
+				><a href={resolve('/resume')}>My résumé</a>
 			</div>
 		</div>
 	</section>
